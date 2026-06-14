@@ -1,0 +1,10 @@
+title       = "overpass"
+baseURL     = "https://overpass-cli.tamnd.com/"
+description = "OpenStreetMap Overpass API CLI"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/overpass-cli"
